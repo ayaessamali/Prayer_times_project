@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Prayer Times</title>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-body-tertiary" style="background-color: #ffffff !important; color: #672a88 !important;">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Qeblaty</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Dashboard</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Qibla</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">calendar</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " aria-disabled="true">Duas</a>
+        </li>
+      </ul>
+    </div> 
+  </div>
+</nav>
+<div class="life">
+  <h1 id="city" >مكة المكرمة</h1>
+  <div class="date">الجمعه-12 ربيع أول 1443 هـ</div>
+</div>
+<div class="Timeboxes">
+    <div class="timebox">
+      <div class="timebox-header">الفجر</div>
+      <div class="timebox-time" id="fajr-time">04:30 AM</div>
+    </div>
+  
+</div>
+<div class="cityDropdown">
+  <select id="city-select">
+    <option value="Cairo" data-country="Egypt">Cairo</option>
+    <option value="London" data-country="United Kingdom">London</option>
+    <option value="Dubai" data-country="United Arab Emirates">Dubai</option>
+  </select>
+  
+</div>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="logic.js"></script>
+</html>
